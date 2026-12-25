@@ -1,19 +1,7 @@
 # WebStorm setup
 
 The project uses JetBrains WebStorm as the IDE. The repository does not contain settings for other editors. `.gitignore`, `.aiignore`, and the host settings check still cover other editor files.
-WebStorm reads the shared settings in `.idea/` when you open the repository root as a project.
-
-## Shared settings in Git
-
-`.gitignore` ignores `.idea/` except for the files in this table. Personal settings, such as `workspace.xml`, the Node.js interpreter, and window layout, stay out of Git.
-
-| File                         | Setting                                                                                                     |
-| ---------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| `.idea/prettier.xml`         | Automatic Prettier configuration from `prettier.config.mjs`. Prettier formats the supported files on save.  |
-| `.idea/jsLinters/eslint.xml` | Automatic ESLint configuration from `eslint.config.mjs`. ESLint fixes the problems that it can fix on save. |
-| `.idea/runConfigurations/`   | Run configurations for the root npm scripts: `check`, `test`, `lint`, `typecheck`, `build`, and `format`.   |
-
-Change a shared file only through a pull request. Review it as code: a run configuration runs a command when a person starts it.
+`.gitignore` ignores `.idea/`, so WebStorm project settings stay out of Git. Each person sets up WebStorm with the steps in this guide.
 File Watchers (`.idea/watcherTasks.xml`) can run programs automatically on each file change. `npm run check:config` rejects this file. See [Enforced rules](ENFORCED_RULES.md).
 
 ## First start
@@ -25,10 +13,10 @@ File Watchers (`.idea/watcherTasks.xml`) can run programs automatically on each 
 
 ## Formatting and linting
 
-- Prettier: **Settings | Languages & Frameworks | JavaScript | Prettier**. The shared setting selects the automatic configuration and **Run on save**. Prettier uses `.prettierignore`, so it does not format vendored skills and generated output.
-- ESLint: **Settings | Languages & Frameworks | JavaScript | Code Quality Tools | ESLint**. The shared setting selects the automatic configuration and **Run eslint --fix on save**.
+- Prettier: **Settings | Languages & Frameworks | JavaScript | Prettier**. Select **Automatic Prettier configuration** and **Run on save**. Prettier uses `.prettierignore`, so it does not format vendored skills and generated output.
+- ESLint: **Settings | Languages & Frameworks | JavaScript | Code Quality Tools | ESLint**. Select **Automatic ESLint configuration** and **Run eslint --fix on save**.
 - EditorConfig: WebStorm reads [.editorconfig](../.editorconfig) by default. Do not change code style settings that conflict with it or with Prettier.
-- Before delivery, run `npm run format:check` and `npm run lint` from the terminal or from the run configurations. Save actions do not replace these checks.
+- Before delivery, run `npm run format:check` and `npm run lint` from the terminal or from the npm tool window. Save actions do not replace these checks.
 
 ## TypeScript and Vue
 

@@ -19,7 +19,7 @@ It contains shared tool configuration, repository checks, Git hooks, GitHub Acti
 | [GitHub Actions](docs/GITHUB_ACTIONS.md)                     | CI workflows, inputs, and CodeQL.                               |
 | [Writing rules](docs/WRITING.md)                             | English documentation rules based on ASD-STE100.                |
 | [Glossary](docs/GLOSSARY.md)                                 | Terms for code, data, and documentation.                        |
-| [WebStorm setup](docs/WEBSTORM.md)                           | IDE settings, formatting, linting, TypeScript, and tests.       |
+| [WebStorm setup](docs/WEBSTORM.md)                           | IDE setup, formatting, linting, TypeScript, and tests.          |
 
 ## AI agents
 

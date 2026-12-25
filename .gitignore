@@ -26,11 +26,7 @@ __temp*
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
-# WebStorm: keep only the shared settings in Git. See docs/WEBSTORM.md.
-.idea/*
-!.idea/runConfigurations/
-!.idea/jsLinters/
-!.idea/prettier.xml
+.idea
 .DS_Store
 *.suo
 *.ntvs*
