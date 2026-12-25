@@ -7,7 +7,7 @@ description: Add a new workspace package to packages/ in this repository. Use wh
 
 Read [AGENTS.md](../../../AGENTS.md) and [the workspace layout](../../../docs/WORKSPACES.md) before you start.
 Use [the project-workflow skill](../project-workflow/SKILL.md) for the implementation and security review after the scaffold.
-This skill makes the empty package structure. It does not authorize publication, a release, or a push to `master` or `main`.
+This skill makes the empty package structure. It does not authorize a branch, a commit, a push, a pull request, publication, or a release.
 
 ## Collect the inputs
 

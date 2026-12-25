@@ -7,7 +7,7 @@ description: Develop and audit code in this repository. Use for package implemen
 
 Read [AGENTS.md](../../../AGENTS.md) before using this workflow.
 That file contains the project requirements and authorization limits.
-This skill does not grant permission to download tools, call paid services, publish, push, or change approved output.
+This skill does not grant permission to create branches, commit, push, open pull requests, download tools, call paid services, publish, or change approved output.
 
 ## Establish the change
 
